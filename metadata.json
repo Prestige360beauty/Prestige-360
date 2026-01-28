@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Preview My Glow - AI Hairstyle Preview",
+  "description": "Visualize your next look with Preview My Glow. Upload a selfie and use advanced Gemini AI to try on hundreds of hairstyles, colors, and cuts before visiting the salon.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
